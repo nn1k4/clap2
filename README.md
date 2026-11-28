@@ -6,3 +6,7 @@
 - `kontekst/` — отчёты, описание вкуса, код приборов, промпты и партитуры островов.
 - `zhurnal_obshchij.jsonl`, `prompty_bez_treka.jsonl`, `dublikaty.json`, `pokrytie.tsv`, `skripty/`.
 - `baza_260_kompakt.zip` — то же самое одним архивом.
+
+## Полная база SQLite (977 МБ)
+`polnaya_baza/` — `baza_260.sqlite`, сжатая в zip и разрезанная на две части (`.part1`, `.part2`, по 61.5 МБ).
+Как склеить, проверить и открыть — `polnaya_baza/KAK_SOEDINIT.md`.
