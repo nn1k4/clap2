@@ -1,0 +1,134 @@
+[
+ {
+  "a": 1,
+  "b": 71,
+  "clap_cos": 0.8335396017460959,
+  "dlit_a": 208.43102,
+  "dlit_b": 211.248,
+  "imya_sovpadaet": 1,
+  "otpechatok_korr": 0.9782,
+  "otpechatok_sdvig_s": 0.0,
+  "vyvod": "одна запись (отпечаток ≥ 0.85, длительность ±6 с)"
+ },
+ {
+  "a": 2,
+  "b": 6,
+  "clap_cos": null,
+  "dlit_a": 214.151837,
+  "dlit_b": 213.577143,
+  "imya_sovpadaet": 1,
+  "otpechatok_korr": 0.9615,
+  "otpechatok_sdvig_s": 0.1,
+  "vyvod": "одна запись (отпечаток ≥ 0.85, длительность ±6 с)"
+ },
+ {
+  "a": 51,
+  "b": 571,
+  "clap_cos": 0.9817815778425671,
+  "dlit_a": 224.992653,
+  "dlit_b": 224.940408,
+  "imya_sovpadaet": 1,
+  "otpechatok_korr": 0.9799,
+  "otpechatok_sdvig_s": 0.0,
+  "vyvod": "одна запись (отпечаток ≥ 0.85, длительность ±6 с)"
+ },
+ {
+  "a": 179,
+  "b": 1037,
+  "clap_cos": 0.8702355081204379,
+  "dlit_a": 243.072,
+  "dlit_b": 239.934694,
+  "imya_sovpadaet": 1,
+  "otpechatok_korr": 0.9192,
+  "otpechatok_sdvig_s": 0.0,
+  "vyvod": "одна запись (отпечаток ≥ 0.85, длительность ±6 с)"
+ },
+ {
+  "a": 249,
+  "b": 636,
+  "clap_cos": null,
+  "dlit_a": 295.008,
+  "dlit_b": 287.016,
+  "imya_sovpadaet": 1,
+  "otpechatok_korr": 0.8108,
+  "otpechatok_sdvig_s": 0.0,
+  "vyvod": "вероятно одна запись в другом мастеринге/монтаже (отпечаток 0.70–0.85)"
+ },
+ {
+  "a": 363,
+  "b": 474,
+  "clap_cos": null,
+  "dlit_a": 271.416,
+  "dlit_b": 260.088,
+  "imya_sovpadaet": 1,
+  "otpechatok_korr": 0.2198,
+  "otpechatok_sdvig_s": 8.0,
+  "vyvod": "то же название, другая запись/исполнение"
+ },
+ {
+  "a": 468,
+  "b": 1329,
+  "clap_cos": 0.8786360742354979,
+  "dlit_a": 198.138776,
+  "dlit_b": 200.16,
+  "imya_sovpadaet": 1,
+  "otpechatok_korr": 0.8939,
+  "otpechatok_sdvig_s": 0.0,
+  "vyvod": "одна запись (отпечаток ≥ 0.85, длительность ±6 с)"
+ },
+ {
+  "a": 1693,
+  "b": 2441,
+  "clap_cos": 0.8509646201345817,
+  "dlit_a": 183.719184,
+  "dlit_b": 185.736,
+  "imya_sovpadaet": 1,
+  "otpechatok_korr": 0.9483,
+  "otpechatok_sdvig_s": 0.0,
+  "vyvod": "одна запись (отпечаток ≥ 0.85, длительность ±6 с)"
+ },
+ {
+  "a": 1748,
+  "b": 2825,
+  "clap_cos": 0.8866282896983876,
+  "dlit_a": 209.04,
+  "dlit_b": 207.072653,
+  "imya_sovpadaet": 1,
+  "otpechatok_korr": 0.9619,
+  "otpechatok_sdvig_s": 0.0,
+  "vyvod": "одна запись (отпечаток ≥ 0.85, длительность ±6 с)"
+ },
+ {
+  "a": 1961,
+  "b": 2780,
+  "clap_cos": 0.9990732567328192,
+  "dlit_a": 213.733878,
+  "dlit_b": 213.5012,
+  "imya_sovpadaet": 1,
+  "otpechatok_korr": 0.9844,
+  "otpechatok_sdvig_s": 0.0,
+  "vyvod": "одна запись (отпечаток ≥ 0.85, длительность ±6 с)"
+ },
+ {
+  "a": 1966,
+  "b": 2193,
+  "clap_cos": 0.6354004882836808,
+  "dlit_a": 218.04,
+  "dlit_b": 221.126531,
+  "imya_sovpadaet": 1,
+  "otpechatok_korr": 0.6077,
+  "otpechatok_sdvig_s": -3.0,
+  "vyvod": "то же название, другая запись/исполнение"
+ },
+ {
+  "a": 2184,
+  "b": 2511,
+  "clap_cos": 0.964077663329207,
+  "dlit_a": 307.752,
+  "dlit_b": 362.064,
+  "imya_sovpadaet": 0,
+  "otpechatok_korr": 0.0332,
+  "otpechatok_sdvig_s": 6.6,
+  "vyvod": "похожие по звуку (CLAP), разные записи"
+ }
+]

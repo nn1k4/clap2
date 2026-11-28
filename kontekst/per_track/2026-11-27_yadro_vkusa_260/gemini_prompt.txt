@@ -1,0 +1,50 @@
+Create a 3-minute song. Timeless sacred choral song with an acoustic orchestral body, solemn, luminous and resonant, in a cathedral. Slow and unhurried, around 70 bpm felt, warm major key shadowed by borrowed minor chords, contemplative yet hopeful. One light, clear female soprano with a pure straight tone sings Latin in long legato phrases; every note is struck cleanly and held, with clean direct steps between notes. A high, silvery choir answers her in every chorus. Instruments: soft high strings, a harp rippling all the way, flute, oboe, violas, soft organ. Low end stays light. Wide dynamics.
+
+Structure:
+[0:00-0:20] Intro: almost silence, soft high strings and harp, the soprano sings a wordless vowel.
+[0:20-0:50] Verse 1: soprano alone over harp and strings.
+[0:50-1:10] Chorus: flute and oboe join, the choir answers.
+[1:10-1:40] Verse 2: violas and soft organ fill the harmony, fuller.
+[1:40-2:00] Chorus: fuller and brighter.
+[2:00-2:15] Bridge: hush, her voice almost alone.
+[2:15-2:50] Final chorus: the grandest, full choir, strings and organ at their brightest.
+[2:50-3:00] Outro: a held vowel, then a clear full final chord, clean stop.
+
+Lyrics:
+[Intro]
+A... a... o... e...
+
+[Verse]
+Lente in nocte venit unda
+Longe lucet ora
+Ad te me ducit aura
+O prima stella, mane
+
+[Chorus]
+Veni, aurora, veni (veni)
+Lumine aureo plena (plena)
+Me redde patriae (patriae)
+
+[Verse]
+Velum album in alto
+Tacent undae, tacet luna
+Nomen tuum canto
+Donec ad te rediero
+
+[Chorus]
+Veni, aurora, veni (veni)
+Lumine argenteo plena (plena)
+Me redde patriae (patriae)
+
+[Bridge]
+Iam prope ora
+Iam te video
+
+[Chorus]
+Veni, aurora, veni (veni)
+Lumine aureo plena (plena)
+Me redde patriae (patriae)
+Noli abire, aurora (aurora)
+
+[Outro]
+A... o... a...

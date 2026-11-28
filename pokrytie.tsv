@@ -1,0 +1,51 @@
+instrument	треков_с_файлами_на_диске	треков_в_базе	файлов_на_диске(без аудио)	файлов_в_базе	аудиофайлов_на_диске(не выгружены)	треки_без_строк_в_базе
+.shagi	260	260	4693	4693	0	
+ISTORIYA_GENERACIJ	2	2	2	2	0	
+ISTORIYA_POLNAYA	2	2	2	2	0	
+OPISANIE_PO_CHASTYAM	260	260	520	520	0	
+PASPORT_I_PROMT	8	8	16	16	0	
+RAZMETKA_UHA	2	2	4	4	0	
+SOSTAV	8	8	8	8	0	
+SVODKA	260	260	260	260	0	
+ZAPIS_KTO_POYOT	1	1	1	1	0	
+crepe	208	208	416	416	0	
+db/lyrics.csv	0	132	0	0	0	
+db/queue/ochered_B	0	260	0	0	0	
+db/queue/reyting_pleylistov	0	260	0	0	0	
+dvizhenie	260	260	260	260	0	
+f0_swift	260	260	260	260	0	
+flamingo	260	260	867	867	0	
+full_analysis	260	260	260	260	0	
+gemini	208	208	624	624	2	
+istochnik	260	260	260	260	0	
+manera_golosa	260	260	260	260	0	
+melodicheskaya_logika	260	260	260	260	0	
+muscriptor	260	260	468	468	0	
+opisanie	260	260	260	260	0	
+otchet:Вкус Laimis по 260 трекам/features_golos_slova.csv	0	260	0	0	0	
+otchet:Вкус Laimis по 260 трекам/features_melodiya.csv	0	260	0	0	0	
+otchet:Вкус Laimis по 260 трекам/features_zvuk.csv	0	260	0	0	0	
+otchet:Вкус Laimis по 260 трекам/ranking_260.csv	0	260	0	0	0	
+otchet:Вкус Laimis по 260 трекам/ranking_260_v1.csv	0	260	0	0	0	
+otchet:Слепые зоны анализа 260 треков/features_new.csv	0	260	0	0	0	
+otchet:Слепые зоны анализа 260 треков/noty_po_trekam.csv	0	260	0	0	0	
+otchet:Слепые зоны анализа 260 треков/pokrytie_po_trekam.csv	0	260	0	0	0	
+otchet:Слепые зоны анализа 260 треков/raznoglasiya_po_trekam.csv	0	260	0	0	0	
+otchet:Слепые зоны анализа 260 треков/vse_priznaki.csv	0	257	0	0	0	
+partitura	260	260	2098	2098	0	
+per_track	0	6	0	0	0	
+pereklichka	260	260	260	260	0	
+pianino_i_sloi	260	260	260	260	0	
+pilot	102	102	110	110	136	
+progon	260	260	260	260	0	
+progon_kaggle	250	250	250	250	0	
+puls_i_roli	260	260	260	260	0	
+sheetsage2	260	260	7020	7020	0	
+sloi	260	260	260	260	0	
+songformer	259	259	259	259	0	
+songformer_kuski	50	50	50	50	0	
+stemy	260	260	260	260	0	
+sverka_not	260	260	260	260	0	
+yue2	4	4	130	130	52	
+yue2_chernovik	260	260	1820	1820	0	
+zhurnal_library_track	0	260	0	0	0	

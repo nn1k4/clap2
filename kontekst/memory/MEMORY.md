@@ -1,0 +1,31 @@
+- [Лучший рецепт Largo Swingle](largo-swingle-luchshiy-recept.md) — из чего собран pesnya18_solo: партитура, слова, стиль и как выведены
+- [Поправка 0.13 с](poprava-energiya-protiv-ataki.md) — приборы по энергии опаздывают против слуха, вычитать
+- [Вторая линия растягивает](yue2-vtoraya-liniya-rastyagivaet.md) — заполненный V: Ins удлиняет песню на треть
+- [Слои проверять ухом](sloi-proveryat-uhom.md) — озвучка слоя поверх оригинала сильнее любого прибора
+- [Расшифровка скэта через Gemini](rasshifrovka-skata-gemini.md) — две модели, ручное сведение, ловушки и что не работает
+- [Конвейер: YuE2 перед Treblo](payplayn-yue2-pered-treblo.md) — три дубля YuE2 → выбор → Treblo с референсом → Suno
+- [Перепройти четыре трека через YuE2](pereproyti-chetyre-treka-cherez-yue2.md) — era_divano, jane_weaver, era_dont_go_away, torrini; после Largo
+- [Suno — не копия, а музыка](suno-ne-kopiya-a-muzyka.md) — зашло то, что по мелодии на оригинал не похоже; Qmax там мерить не для оценки
+- [Промпты Suno, которые зашли на Largo](suno-promt-largo-chto-srabotalo.md) — что сработало, рычаги, и отложенный прогон с негативом на платной подписке
+- [Массовый проход базы](massovyy-prohod-bazy.md) — без генерации, MuScriptor large, Flamingo не пропускать, лимиты не останавливают
+- [Ноты приблизительные — доверие мерить](noty-priblizitelnye-doverie-meryat.md) — партитура свидетель, не эталон; ≥50 % с записью = высокое
+- [Divano: ухо выбрало SheetSage2](divano-uho-vybralo-sheetsage2.md) — партитура по SheetSage2 точнее MuScriptor на слух; давать слушать обе; ритм от SheetSage2, ноты не дробить под слоги
+- [Генерация на Kaggle](generaciya-na-kaggle.md) — YuE2 и тяжёлые шаги на Kaggle T4; дома только если Kaggle недоступен
+- [LoRA по островам вкуса](lora-po-ostrovam-vkusa.md) — после прогона базы: NAR-LoRA на одном острове, A/B ухом
+- [Flamingo на Kaggle acc3](flamingo-na-kaggle-acc3.md) — ealexina под AF-Next; план заменить Space-ротацию; блочное внимание на T4
+- [Проговор YuE2 — системный минус](yue2-progovor-sistemnyy-minus.md) — шёпот/речь вместо пения на 3 пилотах; давить в стиле/negative_style
+- [Полный цикл волны базы](polnyy-cikl-volny-bazy.md) — каждую волну доводить до Gemini+Flamingo+агентских шагов, потом общий анализ по всем
+- [Эксперимент: трек под вкус](eksperiment-trek-pod-vkus.md) — после Flamingo и отчёта 130: своя мелодия из паттернов → аннотация → текст → YuE2 → отбор
+- [Медиана — не рецепт](mediana-ne-recept.md) — промпт из статистики вкуса скучен; нужны движение фактуры и арка
+- [Балл 3359 = дата добавления](ball-3359-data-dobavleniya.md) — цель вкуса брать из ручных плейлистов и BoB; рейтинг v2 260
+- [Простым языком, без жаргона](prostym-yazykom-bez-zhargona.md) — Laimis не знает имён программ; объяснять, что делает, и давать вопросы с таймкодами
+- [Разметка уха — эталон](razmetka-uha-etalon.md) — подробные разметки Laimis в baza/<трек>/RAZMETKA_UHA.md/.json; так же сохранять новые
+- [Вкус: прямой тон, барочная манера](vkus-pryamoj-ton-barochnaya-manera.md) — светлый прямой голос (Libera, Clare College, Largo) любим независимо от пола/возраста; в промпт — манеру
+- [Перед генерацией — прошлые вердикты трека](pered-generaciej-chitat-proshlye-verdikty.md) — читать VERDIKTY/разборы, переносить уроки; сверять регистр голоса с оригиналом замером
+- [Регистр — по солисту, не по смеси](registr-merit-po-solistu.md) — Divano v2A: октава вниз убила женский голос; «детский» лечить стилем
+- [Партитура решает, кто поёт](partitura-reshaet-kto-poyot.md) — регистр строки Vocal = голос; YuE2/ACE пишут на октаву выше; MusicXML → mxl_v_abc.py напрямую
+- [acemusic: рецепт по партитуре](acemusic-recept-po-partiture.md) — Pie Jesu «почти как оригинал»: ноты из MusicXML, без сдвига октавы, сверять расшифровку версий
+- [YuE2: сначала документация](yue2-snachala-dokumentaciya.md) — дубли по точной партитуре забракованы; прочитать yue2.cpp docs до следующей генерации
+- [Чек-лист перед генерацией](cheklist-pered-generaciej.md) — документация сервиса, лимиты, без названий нежеланного, diff с рабочим рецептом, перечитать
+- [Анализ без уха](analiz-bez-uha.md) — с 26.11 Laimis не слушает промежуточное; решать по приборам, источникам и прошлым ответам
+- [Эксперименты не сохранять](eksperimenty-ne-sohranyat.md) — разовые промпты и вопросы — ответ в чате, без файлов в проекте

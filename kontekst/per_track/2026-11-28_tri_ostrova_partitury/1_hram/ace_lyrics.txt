@@ -1,0 +1,47 @@
+[intro]
+
+[verse]
+Nocte vitra somniant,
+color nondum vigilat;
+in saxo frigido
+lucem quaerit anima.
+
+[verse]
+Quis fenestram visitat?
+Radius, vix nascitur;
+et videt vulnera,
+nec recedit: remanet.
+
+[chorus]
+Intra, lux, per vitrea,
+omne fragmen rutilat;
+fracta lucent clarius:
+intra, lux, in intima.
+
+[solo]
+
+[verse]
+Rubor, aurum, caerulum:
+florent saxa frigida;
+ut gemmae, lacrimae
+solem bibunt roseae.
+
+[chorus]
+Intra, lux, per vitrea,
+omne fragmen rutilat;
+fracta lucent clarius:
+intra, lux, in intima.
+
+[bridge]
+Abdidi sub pulvere
+fractum cor et fragmina;
+o amor, omnia
+colligis in rosam.
+
+[chorus]
+Intra, lux, per vitrea,
+omne fragmen rutilat;
+fractum cor fit gloria,
+Domine.
+
+[outro]

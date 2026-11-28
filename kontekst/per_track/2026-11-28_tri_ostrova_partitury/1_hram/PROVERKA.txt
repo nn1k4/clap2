@@ -1,0 +1,152 @@
+ПРОВЕРКА SCORE.abc — остров «храм», 2026-11-28 18:38
+
+### 1. Свой проверяльщик (скретчпад c1/proverka_abc.py): заголовки, такты обоих голосов, части, диапазон, знаки, аккорды, синкопы, длина
+Проверка: SCORE.abc
+Заголовки до K: X T M L Q K
+Голоса до K: ['V: Vocal clef=treble name="Vocal Melody" snm="Vocal"', 'V: Ins clef=treble name="Ins Melody" snm="Inst."']
+
+Части:
+  intro   такты  1– 4: Vocal  4, Ins  4 OK
+  verse   такты  5–12: Vocal  8, Ins  8 OK
+  verse   такты 13–20: Vocal  8, Ins  8 OK
+  chorus  такты 21–28: Vocal  8, Ins  8 OK
+  solo    такты 29–32: Vocal  4, Ins  4 OK
+  verse   такты 33–40: Vocal  8, Ins  8 OK
+  chorus  такты 41–48: Vocal  8, Ins  8 OK
+  bridge  такты 49–56: Vocal  8, Ins  8 OK
+  chorus  такты 57–64: Vocal  8, Ins  8 OK
+  outro   такты 65–66: Vocal  2, Ins  2 OK
+
+Всего тактов: 66 (Ins 66); длина по расчёту 240.0 с = 4:00 (такт 3.64 с)
+Форма: intro 4 · verse 8 · verse 8 · chorus 8 · solo 4 · verse 8 · chorus 8 · bridge 8 · chorus 8 · outro 2
+
+Vocal записано: D5–G6 (MIDI 74–91); звучит (−12): D4–G5
+Медиана записи Bb5 (звучит Bb4)
+Вершина g' (звучит G5): 1 раз, такты [62]
+Ins записано: E5–F6, нот 26
+
+Нот голоса (атак): 187; на долю 90 %; синкоп 0
+Интервалы внутри строк: {'терция': 56, 'шаг': 75, 'скачок от кварты': 28}; самый большой 12 полутонов; октавных 1
+
+Концы строк (звучащая нота, аккорд):
+  verse   строка 1: G4   над C
+  verse   строка 2: F4   над F
+  verse   строка 3: C5   над C
+  verse   строка 4: F4   над F
+  verse   строка 1: G4   над C
+  verse   строка 2: F4   над F
+  verse   строка 3: D5   над Bbmaj7
+  verse   строка 4: F4   над F
+  chorus  строка 1: C5   над C
+  chorus  строка 2: A4   над F
+  chorus  строка 3: C5   над C
+  chorus  строка 4: F4   над F
+  verse   строка 1: C5   над C
+  verse   строка 2: F4   над F
+  verse   строка 3: D5   над Bbmaj7
+  verse   строка 4: F4   над F
+  chorus  строка 1: C5   над C
+  chorus  строка 2: A4   над F
+  chorus  строка 3: C5   над C
+  chorus  строка 4: F4   над F
+  bridge  строка 1: A4   над F/A
+  bridge  строка 2: C5   над C
+  bridge  строка 3: C#5  над A
+  bridge  строка 4: E5   над C
+  chorus  строка 1: C5   над C
+  chorus  строка 2: A4   над F
+  chorus  строка 3: E5   над C7
+  chorus  строка 4: F4   над F
+
+Строк со словами: 28; слогов (= нот) всего: 187
+  verse   такты 5–6    строка 1: 7 нот
+  verse   такты 7–8    строка 2: 7 нот
+  verse   такты 9–10   строка 3: 6 нот
+  verse   такты 11–12  строка 4: 7 нот
+  verse   такты 13–14  строка 1: 7 нот
+  verse   такты 15–16  строка 2: 7 нот
+  verse   такты 17–18  строка 3: 6 нот
+  verse   такты 19–20  строка 4: 7 нот
+  chorus  такты 21–22  строка 1: 7 нот
+  chorus  такты 23–24  строка 2: 7 нот
+  chorus  такты 25–26  строка 3: 7 нот
+  chorus  такты 27–28  строка 4: 7 нот
+  verse   такты 33–34  строка 1: 7 нот
+  verse   такты 35–36  строка 2: 7 нот
+  verse   такты 37–38  строка 3: 6 нот
+  verse   такты 39–40  строка 4: 7 нот
+  chorus  такты 41–42  строка 1: 7 нот
+  chorus  такты 43–44  строка 2: 7 нот
+  chorus  такты 45–46  строка 3: 7 нот
+  chorus  такты 47–48  строка 4: 7 нот
+  bridge  такты 49–50  строка 1: 7 нот
+  bridge  такты 51–52  строка 2: 7 нот
+  bridge  такты 53–54  строка 3: 6 нот
+  bridge  такты 55–56  строка 4: 6 нот
+  chorus  такты 57–58  строка 1: 7 нот
+  chorus  такты 59–60  строка 2: 7 нот
+  chorus  такты 61–62  строка 3: 7 нот
+  chorus  такты 63–64  строка 4: 3 нот
+
+ИТОГ: ЧИСТО
+
+### 2. abc2midi 4.68 (env/abcmidi) — перечитывание партитуры
+4.68 February 18 2022 abc2midi
+writing MIDI file test.mid
+длина MIDI 240.0 с
+
+### 3. tools/abc/takty.py — такты голоса: вступление, вершина, конец
+  1: "F"z8"Dm"z8
+  5: "F"f4a4"C/E"g4c'4
+  6: "Dm7"a4f4"C"g8
+ 21: "F"f6g2"Dm"a4d'4
+ 22: "Bbmaj7"f'6e'2"C"c'8
+ 53: "Db"f8"Bbm"f'4_e'4
+ 54: "Ebmaj7"b4d'4"A"^c'8
+ 55: "Dm"d'6e'2"Bbmaj7"f'4d'4
+ 56: "Csus4"f'8"C"e'8
+ 61: "Db"f6_a2"Eb"b4_e'4
+ 62: "C"g'6f'2"C7"e'8
+ 63: "Gm7"d'4"C7"c'4"F"f8-
+ 64: "F"f16
+ 65: "Bbm/F"z16
+ 66: "F"z16
+
+### 4. tools/abc/vysoty_vokala.py — конец песни (прибор не учитывает знаки ключа: B = си-бемоль, D# = ми-бемоль)
+3:39         B5                   B4  b
+3:40        D#6                  D#5  e'
+3:41         G6                   G5  g'
+3:43         F6                   F5  f'
+3:43         E6                   E5  e'
+3:45         D6                   D5  d'
+3:46         C6                   C5  c'
+3:47         F5                   F4  f
+3:49         F5                   F4  f
+
+### 5. tools/abc/abc_dlya_ace.py — переписывает смену размера в формат ACE. Смены размера нет; единственная разница — прибор обнуляет Ins (он рассчитан на Ins = Z), поэтому его выход НЕ используется
+13c13
+< f6g2a4d'4|f'6e'2c'8|b4a4g4e4|f8z8|
+---
+> Z4|
+45c45
+< f6g2a4d'4|f'6e'2c'8|_d'6c'2b4_a4|g4b4c'8|
+---
+> Z4|
+
+### 6. tools/prompt/validate_package.py --male-forbidden (стили; слов ещё нет)
+ace: проверок 15, провалов 0
+treblo: проверок 17, провалов 0
+suno: проверок 15, провалов 0
+
+### 7. Длины и запреты в стилях
+ace_style.txt: 504 знаков
+treblo_style.txt: 978 знаков
+suno_style.txt: 983 знаков
+suno_exclude.txt: 241 знаков
+treblo_tags.txt: 118 знаков
+treblo_avoid.txt: 80 знаков
+gemini_prompt.txt: 2182 знаков
+treblo_tags.txt теги вне docs/treblo_tags_v3.txt: []
+treblo_avoid.txt теги вне docs/treblo_tags_v3.txt: []
+ace: запретные слова [] | конец «then a clear final chord, clean stop»: True | «every word sung on pitch to the very end»: True
+treblo_style.txt отрицания/запреты: [] | цифры: []

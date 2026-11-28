@@ -1,0 +1,50 @@
+Create a 3-minute song. Timeless sacred choral music blended with hypnotic atmospheric electronica, like a dream inside a dream: a vast cathedral that opens into endless night. Slow and gently swaying, around 74 bpm felt, a warm major key shadowed by borrowed minor chords, mysterious yet hopeful. One light, clear female soprano with a pure straight tone sings Latin in long legato phrases; every note is struck cleanly and held, with clean direct steps between notes. A high, silvery choir rises from the distance and surrounds her. Instruments: a soft synth drone, high strings, a harp and a shimmering synth arpeggio that keep rippling all the way, flute, oboe, violas, soft organ, and a restrained half-time frame drum with soft toms far behind the voices. Low end stays light and warm. Wide dynamics.
+
+Structure:
+[0:00-0:20] Intro: almost silence, a soft synth drone and high strings, harp and synth arpeggio begin; a wordless soprano emerges.
+[0:20-0:50] Verse 1: soprano alone over the rippling harp and strings.
+[0:50-1:10] Chorus: the soft half-time pulse slips in far behind; flute and oboe trace a counterline; the choir answers from the distance.
+[1:10-1:40] Verse 2: violas and soft organ fill the harmony; the choir layers around her.
+[1:40-2:00] Chorus: fuller and more immersive, voices, strings and pulse moving together.
+[2:00-2:15] Bridge: the pulse drops away; her voice almost alone in long echoes.
+[2:15-2:50] Final chorus: the grandest, full choir, strings, organ and pulse at their brightest.
+[2:50-3:00] Outro: a held vowel, then a clear full final chord, clean stop.
+
+Lyrics:
+[Intro]
+A... a... o... e...
+
+[Verse]
+Lente in nocte venit unda
+Longe lucet ora
+Ad te me ducit aura
+O prima stella, mane
+
+[Chorus]
+Veni, aurora, veni (veni)
+Lumine aureo plena (plena)
+Me redde patriae (patriae)
+
+[Verse]
+Velum album in alto
+Tacent undae, tacet luna
+Nomen tuum canto
+Donec ad te rediero
+
+[Chorus]
+Veni, aurora, veni (veni)
+Lumine argenteo plena (plena)
+Me redde patriae (patriae)
+
+[Bridge]
+Iam prope ora
+Iam te video
+
+[Chorus]
+Veni, aurora, veni (veni)
+Lumine aureo plena (plena)
+Me redde patriae (patriae)
+Noli abire, aurora (aurora)
+
+[Outro]
+A... o... a...
